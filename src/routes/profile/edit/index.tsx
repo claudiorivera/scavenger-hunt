@@ -71,7 +71,7 @@ function RouteComponent() {
 					<AvatarFallback>{getInitials(user.name)}</AvatarFallback>
 					<AvatarImage src={image?.src} />
 					<label className="absolute right-0 bottom-0 left-0 cursor-pointer">
-						<div className="text-transparent hover:bg-secondary/80 hover:text-secondary-foreground">
+						<div className="hover:bg-secondary/80 hover:text-secondary-foreground text-transparent">
 							Edit
 						</div>
 						<input

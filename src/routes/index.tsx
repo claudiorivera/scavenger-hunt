@@ -47,7 +47,7 @@ function App() {
 		<div className="flex flex-col justify-center gap-4">
 			{!!myParticipations.length && (
 				<>
-					<h2 className="font-semibold text-lg">My Active Hunts</h2>
+					<h2 className="text-lg font-semibold">My Active Hunts</h2>
 					<ul className="flex flex-col gap-4">
 						{myParticipations.map((participation) => (
 							<li key={participation.huntId}>
@@ -65,9 +65,9 @@ function App() {
 				</>
 			)}
 
-			<div className="-mx-1 my-1 h-px bg-muted" />
+			<div className="bg-muted -mx-1 my-1 h-px" />
 
-			<h2 className="font-semibold text-lg">Available Hunts</h2>
+			<h2 className="text-lg font-semibold">Available Hunts</h2>
 			<ul className="flex flex-col gap-4">
 				{availableHunts.map((hunt) => (
 					<li key={hunt.id} className="flex items-center justify-between gap-4">
@@ -98,7 +98,7 @@ function App() {
 				))}
 			</ul>
 
-			<div className="-mx-1 my-1 h-px bg-muted" />
+			<div className="bg-muted -mx-1 my-1 h-px" />
 
 			<Button variant="secondary" asChild>
 				<Link to="/hunts/create">Create a New Hunt</Link>

@@ -6,7 +6,7 @@ export function cn(...inputs: Array<ClassValue>) {
 }
 
 export function getInitials(fullName?: string | null) {
-	if (!fullName || !fullName.trim()) return "?";
+	if (!fullName?.trim()) return "?";
 
 	return acronymFromString(fullName);
 }
