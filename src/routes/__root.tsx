@@ -114,9 +114,9 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			<body>
 				<Toaster />
 
-				<div className="flex bg-primary p-4 text-primary-foreground">
+				<div className="bg-primary text-primary-foreground flex p-4">
 					<div className="flex-1">
-						<Link to="/" className="font-bold text-2xl">
+						<Link to="/" className="text-2xl font-bold">
 							Scavenger Hunt
 						</Link>
 					</div>

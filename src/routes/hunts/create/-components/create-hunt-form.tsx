@@ -75,7 +75,7 @@ export function CreateHuntForm() {
 							</Button>
 						</div>
 
-						<p className="text-red-500 text-sm">
+						<p className="text-sm text-red-500">
 							{form.formState.errors.items?.[index]?.description?.message}
 						</p>
 					</li>
@@ -93,7 +93,7 @@ export function CreateHuntForm() {
 			</Button>
 
 			{form.formState.errors.items?.root && (
-				<p className="text-red-500 text-sm">
+				<p className="text-sm text-red-500">
 					{form.formState.errors.items.root.message}
 				</p>
 			)}

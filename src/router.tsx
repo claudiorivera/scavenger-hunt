@@ -6,6 +6,10 @@ import * as TanstackQuery from "@/integrations/tanstack-query/root-provider";
 
 import { routeTree } from "@/routeTree.gen";
 
+function Wrap({ children }: { children: ReactNode }) {
+	return <TooltipProvider>{children}</TooltipProvider>;
+}
+
 // Create a new router instance
 export const getRouter = () => {
 	const rqContext = TanstackQuery.getContext();
@@ -14,13 +18,7 @@ export const getRouter = () => {
 		routeTree,
 		context: { ...rqContext },
 		defaultPreload: "intent",
-		Wrap: ({ children }: { children: ReactNode }) => (
-			<TooltipProvider>
-				<TanstackQuery.Provider {...rqContext}>
-					{children}
-				</TanstackQuery.Provider>
-			</TooltipProvider>
-		),
+		Wrap,
 	});
 
 	setupRouterSsrQueryIntegration({

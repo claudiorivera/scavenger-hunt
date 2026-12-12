@@ -27,7 +27,7 @@ export function ItemLink({
 					</Link>
 				</Button>
 				{isCollected && (
-					<div className="absolute -right-6 text-success">
+					<div className="text-success absolute -right-6">
 						<CheckCircleIcon className="h-4 w-4" />
 					</div>
 				)}
