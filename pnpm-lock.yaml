@@ -198,8 +198,8 @@ importers:
         specifier: 5.3.2
         version: 5.3.2
       '@hookform/resolvers':
-        specifier: 7.1.1
-        version: 7.1.1(@standard-schema/spec@1.1.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        specifier: 7.1.2
+        version: 7.1.2(@standard-schema/spec@1.1.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@paralleldrive/cuid2':
         specifier: 3.3.0
         version: 3.3.0
@@ -271,7 +271,7 @@ importers:
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       nitro:
         specifier: latest
-        version: 3.0.26122300
+        version: 3.0.26123000
       pg:
         specifier: 8.23.1
         version: 8.23.1
@@ -1071,8 +1071,8 @@ packages:
   '@fontsource-variable/inter@5.3.2':
     resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
 
-  '@hookform/resolvers@7.1.1':
-    resolution: {integrity: sha512-87im8Z4jhHDbqQcCfaoNpukr0lYGZRxpNdjgN64Q/yZ0Gp1pVXX5FqMzziHA7rAVwYSyDKIgK64OTbQbdfGRiQ==}
+  '@hookform/resolvers@7.1.2':
+    resolution: {integrity: sha512-pfC4Dw+QsoHtRBXTKdQaRvs3kpy76L3mgRaLnKekYr9DQREtQx4zrVoZHnBb44+ZZWe5CMFqpqQ5t+SBa7KXgQ==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -2955,8 +2955,8 @@ packages:
       react: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
       react-dom: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
 
-  nitro@3.0.26122300:
-    resolution: {integrity: sha512-VSoemesx9g+tH+/HjroMywLaBc8XEBoQf3GKKf4r/ihlxM2OfBnIhVXl9Yj3LpTj2qvgufd3DLDB/OOEJ2oavQ==}
+  nitro@3.0.26123000:
+    resolution: {integrity: sha512-1Y83TpkCleMoT+ol9HLqJizjnjcdW6Ppa9ijjEOzle/hN2SRrbM6fT/fOiFKur5RbDbj47N4EqHKBUyyRLP7Wg==}
     engines: {node: '>=22.22.0'}
     hasBin: true
 
@@ -4028,7 +4028,7 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.2': {}
 
-  '@hookform/resolvers@7.1.1(@standard-schema/spec@1.1.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.1.2(@standard-schema/spec@1.1.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
@@ -5616,7 +5616,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  nitro@3.0.26122300:
+  nitro@3.0.26123000:
     dependencies:
       crossws: 0.4.17(srvx@1.0.11)
       env-runner: 0.3.15
